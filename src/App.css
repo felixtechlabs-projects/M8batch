@@ -1,0 +1,7 @@
+.box {
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+    margin: 8px;
+    box-shadow: 5px 5px 5px gray;
+}
