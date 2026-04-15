@@ -123,8 +123,6 @@ const FirestoreTodos = () => {
                     }
                 </tbody>
             </table>
-
-
         </div>
     )
 }
